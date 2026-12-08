@@ -26,6 +26,10 @@ A sanitized public documentation set derived from a privately operated, security
 
 > **Publication note:** Hostnames, IP addresses, DNS names, account identities, filesystem paths, and other operational identifiers in this repository are intentionally substituted or generalized. Architectural relationships, security controls, engineering decisions, validation methods, and lessons learned are preserved where they provide technical value.
 
+## Governed Local Retrieval Example
+
+- [Governed local retrieval example](examples/governed-local-retrieval/) — runnable PowerShell demonstration using synthetic documents.
+
 ## Project Purpose
 
 This project documents the design and operation of a small enterprise-inspired lab environment built around:
