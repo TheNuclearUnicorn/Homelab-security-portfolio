@@ -1,0 +1,8 @@
+{
+  "allowed": {
+    "runbooks/service-restart.md": "service-restart.md"
+  },
+  "excluded": [
+    "runbooks/recovery-fixture.md"
+  ]
+}
