@@ -136,6 +136,8 @@ See [Network Segmentation](docs/architecture/network-segmentation.md).
 - accepted controlled Homelab RAG baseline with deterministic export, provenance/state enforcement, profile-aware retrieval, negative security testing, and rebuild/rollback.
 - bounded Homelab orchestration with deterministic routing, five profile-scoped agents, auditable route decisions, provenance validation, and rollback to the prior direct-MCP baseline.
 
+- accepted governed local knowledge operations (December 2026), including bounded domain-denial regression testing, provenance, reviewed documentation changes, and rollback-protected synchronization. See [Local AI Security Boundary](docs/security/local-ai-security-boundary.md#december-2026-acceptance).
+
 ### Current with open hardening or maturity work
 
 - selected SSH server-side hardening;
