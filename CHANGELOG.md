@@ -16,6 +16,8 @@ This changelog records public-portfolio documentation releases, not production i
 - controlled Homelab knowledge/RAG documentation covering deterministic default-deny export, durable provenance/state, profile-aware retrieval, stale/deleted/disabled-domain denial, prompt-injection boundary testing, and corpus rebuild/rollback validation;
 - accepted Prompt 03 bounded Homelab orchestration documentation, including deterministic routing, five profile-scoped agents, auditable route decisions, provenance validation, prompt-injection/data-boundary enforcement, and rollback to the prior direct read-only MCP baseline;
 - public website delivery case study covering Astro build automation, GitHub Pages deployment, Cloudflare-managed custom-domain DNS, repository cleanup, and migration away from a private website ingress path;
+- accepted bounded local knowledge operations in December 2026; validated read-only retrieval, deterministic domain denial, provenance, transactional synchronization, and rollback evidence.
+
 ### Changed
 
 - case-study navigation expanded;
