@@ -4,7 +4,7 @@ document_id: "HSP-SEC-003"
 document_type: "security-architecture"
 status: "current-with-open-items"
 environment: "sanitized-public-derivative"
-last_reviewed: "2026-09-21"
+last_reviewed: "2026-12-11"
 sanitization: "operational-identifiers-substituted"
 tags:
   - local-ai
@@ -324,6 +324,16 @@ orchestration rebuild -> PASS
 rollback to direct read-only MCP baseline -> PASS
 restore accepted orchestrated state -> PASS
 ```
+
+## December 2026 Acceptance
+
+The lab's local knowledge operations are accepted within their documented bounded scope. Read-only retrieval, deterministic request routing, document provenance, reviewed documentation changes, and rollback-protected synchronization form the operational baseline.
+
+Live acceptance testing identified a gap in recognition of excluded domain names. An isolated router candidate corrected the gap before controlled promotion. Twenty isolated regression tests and seven bounded live controls passed, including six requests denied before reaching the underlying retrieval interface and one authorized retrieval.
+
+The final synchronization across the content mirror and three control planes committed fourteen replacements. Validation matched all thirty-nine expected file hashes and all fourteen retained original hashes. Nine generated project source bundles were locally validated against twenty-six canonical inputs. Independent equality verification of uploaded bundle bytes remains a limitation.
+
+These results establish a reproducible knowledge and change-control foundation within the authorized lab domain. They do not establish universal semantic classification, additional domain access, write authority, or recurring production automation. Future onboarding and observability work remain separately governed.
 
 ## Troubleshooting
 
